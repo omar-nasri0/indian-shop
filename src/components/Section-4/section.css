@@ -1,0 +1,28 @@
+.section-4{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.section-4 .signup-btn{
+    padding: 10px 25px 10px 25px;
+    border: 2px solid rgb(239, 228, 17);
+    margin: auto;
+    background-color: inherit;
+    margin-bottom: 15px;
+}
+.section-4 h2,.section-4 p{
+    text-align: center;
+    margin-top: 5px;
+}
+.section-4 .download-buttons{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 25px;
+}
+.section-4 .download-buttons img{
+    width: 250px;
+    height: 100px;
+}

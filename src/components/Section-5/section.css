@@ -1,0 +1,33 @@
+.section-5 .father-section-5{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.section-5 .father-section-5 .left{
+    display: flex;
+    flex-direction: column;
+}
+.section-5 .father-section-5 .left .left-top{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 5px 12px 5px;
+    border-radius: 15px;
+    width: 60vw;
+    box-shadow:4px 1px 5px  rgb(172, 171, 171);
+    margin-top: 50px;
+}
+.section-5 .father-section-5 .left .left-b{
+    width: 60vw;
+    border-radius: 15px;
+    
+    margin-top: 15px;
+    
+}
+.section-5 .father-section-5 .left .left-top p.pleft{
+    margin-top: 0px;
+    cursor: pointer;
+}
+
+.section-5 .father-section-5 .right{
+    width: 25vw;
+}

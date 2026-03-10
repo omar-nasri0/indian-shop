@@ -1,0 +1,30 @@
+ul.swipernum{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+ul.swipernum li{
+    list-style: none;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 2px 1px 4px rgb(172, 171, 171);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul.swipernum li.active{
+    background-color: yellow;
+}
+ul.swipernum li a{
+    text-decoration: none;
+}
+ul.swipernum li a p{
+    margin-top: -1px;
+}

@@ -1,0 +1,82 @@
+.section-5 .flex{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+.section-5  .flex .cart{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    margin-top: 15px;
+    align-items: center;
+    box-shadow:4px 1px 5px  rgb(172, 171, 171);
+}
+
+.section-5  .flex .cart .info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.section-5 .cart .image-container {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+}
+
+.section-5 .cart .image-container img {
+    width: 100%;
+    height: 100%;
+}
+
+.section-5  .icons {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    transition: bottom 0.5s ease;
+}
+
+.section-5 .icon {
+    background-color: orange;
+    border-radius: 50%;
+    padding: 10px;
+    font-size: 20px;
+
+}
+
+.section-5 .image-container:hover .icons {
+    bottom: 100px;
+    cursor: pointer;
+}
+.section-5  .cart p.name{
+    font-weight: 600;
+    color: black;
+    max-width: 250px;
+    text-align: center;
+    margin-top: 15px;
+}
+.section-5 .cart p.price{
+    color: green;
+    text-align: center;
+    
+}
+.section-5 .list{
+    display: block;
+}
+.section-5 .list .cart{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    height: max-content;
+    box-shadow:4px 1px 5px  rgb(172, 171, 171);
+    margin-top: 15px;
+}
+.section-5 .list .cart .info p.price{
+    text-align: left;
+}

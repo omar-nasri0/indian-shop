@@ -1,0 +1,6 @@
+.swiper .swiper-wrapper{
+    background-color: rgb(202, 202, 173);
+    display: flex;
+    overflow: hidden;
+   margin-top: 50px;
+}

@@ -1,0 +1,38 @@
+.section-5 .filter{
+margin-top: 25px;
+}
+.section-5 .category-filter {
+    padding: 20px;
+    background-color: #f8f8f8;
+}
+
+.section-5 .category-filter h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.section-5 .categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.section-5 .categories button {
+    padding: 10px 20px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.section-5 .categories button:hover {
+    background-color: #e0e0e0;
+}
+
+.section-5 .categories button.active {
+    background-color: #ffc107;
+    color: #fff;
+    border-color: #ffc107;
+}

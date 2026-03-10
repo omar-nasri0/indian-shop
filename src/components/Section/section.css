@@ -1,0 +1,115 @@
+
+.section {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    
+  }
+  .section button.btn{
+    padding: 10px 25px 10px 25px;
+    background-color: white;
+    border: 2px solid #eded12;
+    margin-top: 25px;
+    cursor: pointer;
+  }
+  .section button.btn a{
+    color: black;
+    text-decoration: none;
+  }
+  .section h2 {
+    color: #cfdb28;
+    font-size: 1.2rem;
+  }
+  
+  .section h1 {
+    color: #000;
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  
+  .section .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+  }
+  
+
+  .section .card {
+    position: relative;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .section .card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .section .card-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    position: relative;
+  }
+  
+  .section .card::before {
+    content: '';
+    position: absolute;
+    top: 30%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0)); 
+    z-index: 1; 
+  }
+  
+  .section .card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 2; /* لجعل النص يظهر فوق التدرج */
+    color: white;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  .section .card-content h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .section .card:hover .card-content h3 {
+    color: #ffcc00; /* تغيير لون النص عند التمرير */
+  }
+  
+  /* تصميم متجاوب */
+  @media (max-width: 1024px) {
+    .section .cards-grid {
+      grid-template-columns: repeat(2, 1fr); /* 2 كروت في الصف */
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .section .cards-grid {
+      grid-template-columns: 1fr; /* 1 كرت في الصف */
+    }
+  
+    .section .card-image {
+      height: 200px;
+    }
+  }
+  
+  @media (max-width: 350px) {
+    .section .card-image {
+      height: 150px;
+    }
+  
+    .section .card-content h3 {
+      font-size: 1.2rem;
+    }
+  }
+  
